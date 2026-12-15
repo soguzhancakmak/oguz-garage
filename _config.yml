@@ -1,0 +1,2 @@
+# GitHub Pages noktayla başlayan klasörleri yayınlamaz; Tesla'nın okuduğu public key için gerekli.
+include: [".well-known"]
